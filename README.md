@@ -171,7 +171,7 @@ docker build -t llm-app:latest .
 
 **Step 2: Run the container**
 ```bash
-docker run -e GEMINI_API_KEY="your-api-key-here" -p 8000:8000 llm-app:latest
+docker run -d -p 80:8000 -e GEMINI_API_KEY="your-api-key-here" llm-app:latest
 ```
 
 **Step 3: Open in browser**
