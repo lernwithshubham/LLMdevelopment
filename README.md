@@ -209,14 +209,3 @@ curl -X POST http://localhost:8000/api/batch \
 
 ---
 
-## 📧 Support
-
-- **Documentation**: See this README
-- **Issues**: [GitHub Issues](https://github.com/lernwithshubham/LLMdevelopment/issues)
-- **Author**: [@lernwithshubham](https://github.com/lernwithshubham)
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
